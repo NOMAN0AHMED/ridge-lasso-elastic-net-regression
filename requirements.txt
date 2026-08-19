@@ -1,0 +1,20 @@
+#cd ~/Desktop
+# cd DataScienceCourse
+#conda activate /Users/nomanmacbook/Desktop/DataScienceCourse/ds_env
+#pip3 install -r requirements.txt
+
+ipykernel
+numpy
+pandas
+openpyxl
+matplotlib
+seaborn
+bs4
+flask
+FLASK
+seaborn
+scikit-learn
+imblearn
+ucimlrepo
+statsmodels
+kagglehub
